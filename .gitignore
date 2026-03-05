@@ -1,0 +1,26 @@
+# Build artifacts
+verify
+benchmark
+*.o
+*.obj
+*.exe
+*.out
+*.log
+*.linkinfo
+*.cubin
+*.fatbin
+
+# CUDA intermediate files
+*.nvcc.*
+*.cudafe.*
+*.d
+
+# Editor/IDE artifacts
+*.swp
+*.swo
+*.bak
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
